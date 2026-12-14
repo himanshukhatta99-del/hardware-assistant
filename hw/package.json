@@ -1,0 +1,2 @@
+{"name":"hw-assistant","private":true,"type":"module","engines":{"node":">=22.6"},
+ "scripts":{"start":"node --experimental-strip-types src/cli.ts","test":"node --experimental-strip-types --test test/*.test.ts"}}
